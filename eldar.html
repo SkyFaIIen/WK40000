@@ -1,0 +1,130 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эльдары - Warhammer 40,000</title>
+    <link rel="stylesheet" href="css/page4.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">← Назад на главную</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="faction-header">
+            <h1>Эльдары</h1>
+            <p class="faction-tagline">"Древняя раса на грани вымирания"</p>
+        </section>
+
+        <div class="content-grid">
+            <div class="faction-info">
+                <h2>Об Эльдарах</h2>
+                <p>Эльдары — древняя раса с развитой технологией и мощными псионическими способностями. После падения их цивилизации они стали кочевниками, скитающимися по галактике на огромных кораблях-мирах.</p>
+                
+                <h3>Основные подрасы:</h3>
+                <ul>
+                    <li><strong>Эльдары Кораблей-Миров</strong> - основная фракция</li>
+                    <li><strong>Тёмные Эльдары</strong> - жестокие обитатели Комморрага</li>
+                    <li><strong>Экзодиты</strong> - примитивные племена</li>
+                    <li><strong>Хранители</strong> - защитники умирающей расы</li>
+                </ul>
+
+                <h3>Аспекты Войны:</h3>
+                <div class="eldar-aspects">
+                    <div class="aspect-card">
+                        <h4>Страйкинг Скорпионы</h4>
+                        <p>Элитные войска ближнего боя, мастера скрытности</p>
+                    </div>
+                    <div class="aspect-card">
+                        <h4>Направляющие Соколы</h4>
+                        <p>Снайперы и разведчики, непревзойденные в точности</p>
+                    </div>
+                    <div class="aspect-card">
+                        <h4>Огненные Драконы</h4>
+                        <p>Специалисты по штурму и тяжелому вооружению</p>
+                    </div>
+                    <div class="aspect-card">
+                        <h4>Яростные Банши</h4>
+                        <p>Быстрые атакующие войска с психо-криками</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faction-units">
+                <h2>Военная доктрина</h2>
+                <p>Эльдары полагаются на скорость, маневренность и высокотехнологичное оружие. Их тактика основана на быстрых ударах и отступлениях.</p>
+                
+                <h3>Ключевые юниты:</h3>
+                <ul>
+                    <li>Хранители Судьбы</li>
+                    <li>Варлоки</li>
+                    <li>Воющие Банши</li>
+                    <li>Огненные Драконы</li>
+                    <li>Направляющие Соколы</li>
+                    <li>Танки-призраки</li>
+                </ul>
+
+                <h3>Технологии:</h3>
+                <p>Эльдары используют психоплазму и кость духа в своей технологии. Их оружие и транспортные средства невероятно быстры и маневренны.</p>
+
+                <h3>Проклятье Слаанеш</h3>
+                <p>После Падения Эльдаров их души находятся под постоянной угрозой быть поглощенными богом Хаоса Слаанеш. Для защиты они используют камни души.</p>
+            </div>
+        </div>
+
+        <section class="gallery">
+            <h2>Галерея Эльдаров</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('img/def.jpg', 'Хранители - основная боевая сила Эльдаров')">
+                    <img src="img/def.jpg">
+                    <div class="gallery-caption">Хранители - основная боевая сила Эльдаров</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/lord.jpg', 'Лорды-призраки - механические воины')">
+                    <img src="img/lord.jpg">
+                    <div class="gallery-caption">Лорды-призраки - механические воины</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/sok.jpeg', 'Танки-призраки - быстрые и смертоносные')">
+                    <img src="img/sok.jpeg">
+                    <div class="gallery-caption">Танки-призраки - быстрые и смертоносные</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/prov.jpg', 'Провидцы - могущественные псионики')">
+                    <img src="img/prov.jpg">
+                    <div class="gallery-caption">Провидцы - могущественные псионики</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/sled.jpg', 'Следопыты - мастера разведки и скрытности')">
+                    <img src="img/sled.jpg">
+                    <div class="gallery-caption">Следопыты - мастера разведки и скрытности</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модальное окно для увеличенного изображения -->
+        <div id="imageModal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div id="modalCaption" class="modal-caption"></div>
+        </div>
+
+        <a href="index.html" class="btn-back">Вернуться на главную</a>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="scroll-to-top" aria-label="Наверх">↑</button>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>

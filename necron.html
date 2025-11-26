@@ -1,0 +1,135 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Некроны - Warhammer 40,000</title>
+    <link rel="stylesheet" href="css/page6.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">← Назад на главную</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="faction-header">
+            <h1>Некроны</h1>
+            <p class="faction-tagline">"Мы пробудились. Галактика будет нашей."</p>
+        </section>
+
+        <div class="content-grid">
+            <div class="faction-info">
+                <h2>О Некронах</h2>
+                <p>Некроны — древняя механическая раса, пробуждающаяся от 60-миллионолетнего сна. Некогда биологическая раса некронтиров, они заключили сделку с Звездными Богами и стали бессмертными машинами.</p>
+                
+                <h3>История:</h3>
+                <ul>
+                    <li>Война с Древними (60 млн лет назад)</li>
+                    <li>Сделка с К'танами (Звездными Богами)</li>
+                    <li>Великий сон (60 миллионов лет)</li>
+                    <li>Пробуждение (41-е тысячелетие)</li>
+                </ul>
+
+                <h3>Известные династии:</h3>
+                <div class="dynasties">
+                    <div class="dynasty-card">
+                        <h4>Сахех</h4>
+                        <p>Воинственная династия под руководством Имогена Штормоносца</p>
+                    </div>
+                    <div class="dynasty-card">
+                        <h4>Новох</h4>
+                        <p>Технологически продвинутая династия</p>
+                    </div>
+                    <div class="dynasty-card">
+                        <h4>Меприт</h4>
+                        <p>Консервативная династия, стремящаяся к восстановлению империи</p>
+                    </div>
+                    <div class="dynasty-card">
+                        <h4>Некронтир</h4>
+                        <p>Первая династия, правившая до Великого Сна</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faction-units">
+                <h2>Военные силы</h2>
+                <p>Некроны обладают передовыми технологиями и способностью к самовосстановлению. Их войска практически бессмертны.</p>
+                
+                <h3>Ключевые юниты:</h3>
+                <ul>
+                    <li>Воины Некронов (основная пехота)</li>
+                    <li>Бессмертные (элитная пехота)</li>
+                    <li>Лич-гвардия (личная охрана)</li>
+                    <li>Разрушители (тяжелое вооружение)</li>
+                    <li>Каноптекские создания:
+                        <ul>
+                            <li>Шрамы</li>
+                            <li>Шпили</li>
+                            <li>Пожиратели</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>Технологии:</h3>
+                <p>Некроны обладают самыми передовыми технологиями в галактике, включая телепортацию, оружие гауссового излучения и самовосстанавливающиеся тела.</p>
+
+                <h3>Фазовые технологии</h3>
+                <p>Некроны могут проходить сквозь материю, делая их практически неуязвимыми для обычного оружия.</p>
+            </div>
+        </div>
+
+        <section class="gallery">
+            <h2>Галерея Некронов</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('img/necr.jpg', 'Воины Некронов - основная боевая сила')">
+                    <img src="img/necr.jpg" alt="Воины Некронов">
+                    <div class="gallery-caption">Воины Некронов - основная боевая сила</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/mon.jpg', 'Монолит - массивная мобильная крепость')">
+                    <img src="img/mon.jpg" alt="Монолит">
+                    <div class="gallery-caption">Монолит - массивная мобильная крепость</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/pov.jpg', 'Повелитель Некронов - повелитель династии')">
+                    <img src="img/pov.jpg" alt="Повелитель Некронов">
+                    <div class="gallery-caption">Повелитель Некронов - повелитель династии</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/bes.jpg', 'Бессмертные - элитные воины Некронов')">
+                    <img src="img/bes.jpg" alt="Бессмертные">
+                    <div class="gallery-caption">Бессмертные - элитные воины Некронов</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/des.jpeg', 'Разрушители - мобильные боевые платформы')">
+                    <img src="img/des.jpeg" alt="Разрушители">
+                    <div class="gallery-caption">Разрушители - мобильные боевые платформы</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модальное окно для увеличенного изображения -->
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage" alt="Увеличенное изображение">
+            <div id="modalCaption" class="modal-caption"></div>
+        </div>
+
+        <a href="index.html" class="btn-back">Вернуться на главную</a>
+    </main>
+
+    <!-- Кнопка возврата вверх -->
+    <button class="scroll-to-top" aria-label="Наверх">↑</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>

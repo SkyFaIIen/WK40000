@@ -1,0 +1,154 @@
+/* Базовые стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+/* Навигационная панель */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #333;
+}
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo {
+    width: 50px;
+    height: 50px;
+    background-color: #8B0000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: bold;
+}
+.nav-brand span {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #8B0000;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-weight: 500;
+    transition: color 0.3s;
+    position: relative;
+}
+.nav-links a:hover, .nav-links a.active {
+    color: #8B0000;
+}
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #8B0000;
+}
+/* Основной контент */
+section {
+    margin: 80px 0;
+}
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #8B0000;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+/* Форма обратной связи */
+.contact-form {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: 60px;
+}
+.form {
+    display: grid;
+    gap: 20px;
+    max-width: 600px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+input, textarea {
+    padding: 12px;
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-size: 1rem;
+}
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #8B0000;
+}
+.btn-primary {
+    padding: 12px 25px;
+    background-color: #8B0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    justify-self: start;
+}
+.btn-primary:hover {
+    background-color: #a52a2a;
+}
+/* Футер */
+footer {
+    background-color: #111;
+    padding: 30px 0;
+    margin-top: 60px;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+.footer-content p {
+    margin-bottom: 10px;
+    color: #777;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

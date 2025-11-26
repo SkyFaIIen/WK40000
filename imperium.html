@@ -1,0 +1,107 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Империум Человечества - Warhammer 40,000</title>
+    <link rel="stylesheet" href="css/page1.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">← Назад на главную</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="faction-header">
+            <h1>Империум Человечества</h1>
+            <p class="faction-tagline">«В войне за выживание не может быть никаких условностей — любой, кто не сражается на вашей стороне, — враг, которого необходимо сокрушить!»</p>
+        </section>
+
+        <div class="content-grid">
+            <div class="faction-info">
+                <h2>Об Империуме</h2>
+                <p>Империум Человечества — галактическая империя, объединяющая миллионы миров под властью человечества. Управляется с Святой Терры под духовным руководством Императора.</p>
+                
+                <h3>Ключевые организации:</h3>
+                <ul>
+                    <li><strong>Адептус Астартес</strong> - Космические Десантники</li>
+                    <li><strong>Имперская Гвардия</strong> - Основная военная сила</li>
+                    <li><strong>Адептус Механикус</strong> - Культ техножрецов</li>
+                    <li><strong>Инквизиция</strong> - Охотники на ересь</li>
+                    <li><strong>Адепта Сороритас</strong> - Сестры Битвы</li>
+                </ul>
+
+                <h3>Идеология:</h3>
+                <p>Империум проповедует крайний милитаризм, ксенофобию и религиозный фанатизм. Любая угроза человечеству уничтожается безжалостно.</p>
+            </div>
+
+            <div class="faction-units">
+                <h2>Известные подразделения</h2>
+                <ul>
+                    <li>Ультрамарины</li>
+                    <li>Кровавые Ангелы</li>
+                    <li>Имперские Кулаки</li>
+                    <li>Кадианцы</li>
+                    <li>Орден Кровавой Розы</li>
+                    <li>Серые Рыцари</li>
+                </ul>
+
+                <h3>Военная доктрина</h3>
+                <p>Империум полагается на массовость и огневую мощь. Тактика основана на подавлении противника численностью и артиллерией.</p>
+            </div>
+        </div>
+
+        <section class="gallery">
+            <h2>Галерея Империума</h2>
+            <div class="gallery-strip">
+                <div class="gallery-item" onclick="openModal('img/space.jpg', 'Адептус Астартес - Космические Десантники')">
+                    <img src="img/space.jpg">
+                    <div class="gallery-caption">Адептус Астартес - Космические Десантники</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/gvar.jpg', 'Имперская Гвардия - основная военная сила')">
+                    <img src="img/gvar.jpg">
+                    <div class="gallery-caption">Имперская Гвардия - основная военная сила</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/sis.png', 'Адепта Сороритас - Сестры Битвы (Алина Мученица)')">
+                    <img src="img/sis.png">
+                    <div class="gallery-caption">Адепта Сороритас - Сестры Битвы (Алина Мученица)</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/mech.jpg', 'Адептус Механикус - Духовенство Марса почитающие технологии')">
+                    <img src="img/mech.jpg">
+                    <div class="gallery-caption">Адептус Механикус</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/ink.jpg', 'Ордо Еретикус - Защитники Империума от Ереси и её последователей')">
+                    <img src="img/ink.jpg">
+                    <div class="gallery-caption">Инквизиция</div>
+                </div>
+            </div>
+        </section>
+
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+
+        <a href="index.html" class="btn-back">Вернуться на главную</a>
+    </main>
+
+    <!-- Кнопка возврата наверх -->
+    <button class="btn-top" onclick="scrollToTop()" id="topBtn">↑</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тираниды - Warhammer 40,000</title>
+    <link rel="stylesheet" href="css/page7.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">← Назад на главную</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="faction-header">
+            <h1>Тираниды</h1>
+            <p class="faction-tagline">"Великий Пожиратель пришел. Бегите. Бегите, пока можете."</p>
+        </section>
+
+        <div class="content-grid">
+            <div class="faction-info">
+                <h2>О Тиранидах</h2>
+                <p>Тираниды — инопланетный рой, прибывший из межгалактического пространства. Их единственная цель — потребление всей биомассы во Вселенной. Они представляют собой единый коллективный разум — Роевое Сознание.</p>
+                
+                <h3>Происхождение:</h3>
+                <ul>
+                    <li>Прибыли из-за пределов галактики</li>
+                    <li>Единый коллективный разум</li>
+                    <li>Цель - потребление всей биомассы</li>
+                    <li>Адаптируются к любой угрозе</li>
+                </ul>
+
+                <h3>Основные ульи:</h3>
+                <div class="hive-fleets">
+                    <div class="fleet-card">
+                        <h4>Улей Левиафан</h4>
+                        <p>Самый крупный и опасный улей, угрожающий Segmentum Ultima</p>
+                    </div>
+                    <div class="fleet-card">
+                        <h4>Улей Кракен</h4>
+                        <p>Агрессивный улей, специализирующийся на быстрых атаках</p>
+                    </div>
+                    <div class="fleet-card">
+                        <h4>Улей Горгон</h4>
+                        <p>Известен своей устойчивостью к ядам и токсинам</p>
+                    </div>
+                    <div class="fleet-card">
+                        <h4>Улей Гидра</h4>
+                        <p>Быстро адаптируется и развивает контрмеры</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faction-units">
+                <h2>Биология и тактика</h2>
+                <p>Каждый тиранид является частью единого организма. Они создаются для конкретных задач и могут быстро эволюционировать в ответ на угрозы.</p>
+                
+                <h3>Ключевые организмы:</h3>
+                <ul>
+                    <li>Термиганты (основная пехота)</li>
+                    <li>Горнилы (тяжелое вооружение)</li>
+                    <li>Воин-тиранид (элитная пехота)</li>
+                    <li>Зоантропы (псионические атаки)</li>
+                    <li>Ликтры (разведчики-альфа)</li>
+                    <li>Карнифексы (живое оружие)</li>
+                </ul>
+
+                <h3>Роевое Сознание</h3>
+                <p>Коллективный разум, управляющий всеми тиранидами. Чем больше тиранидов в рое, тем умнее и сильнее становится Сознание.</p>
+
+                <h3>Пожирающие Тенди</h3>
+                <p>Микроорганизмы, сопровождающие рой. Они разлагают всю органику, делая планету бесплодной.</p>
+            </div>
+        </div>
+
+        <section class="gallery">
+            <h2>Галерея Тиранидов</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('img/term.jpg', 'Термаганты - основная пехота роя')">
+                    <img src="img/term.jpg">
+                    <div class="gallery-caption">Термаганты - основная пехота роя</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/war.jpg', 'Воин-тиранид - синапс-существо')">
+                    <img src="img/war.jpg">
+                    <div class="gallery-caption">Воин-тиранид - синапс-существо</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/fex.jpg', 'Тираннофекс - живой танк роя')">
+                    <img src="img/fex.jpg">
+                    <div class="gallery-caption">Тираннофекс - живой танк роя</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/karn.jpg', 'Карнифекс - живое оружие массового поражения')">
+                    <img src="img/karn.jpg">
+                    <div class="gallery-caption">Карнифекс - живое оружие массового поражения</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/zoo.jpg', 'Зоантроп - псионическое оружие роя')">
+                    <img src="img/zoo.jpg">
+                    <div class="gallery-caption">Зоантроп - псионическое оружие роя</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модальное окно для увеличенного изображения -->
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div id="modalCaption" class="modal-caption"></div>
+        </div>
+
+        <a href="index.html" class="btn-back">Вернуться на главную</a>
+    </main>
+
+    <!-- Кнопка возврата вверх -->
+    <button class="scroll-to-top" aria-label="Наверх">↑</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>

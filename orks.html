@@ -1,0 +1,131 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Орки - Warhammer 40,000</title>
+    <link rel="stylesheet" href="css/page3.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">← Назад на главную</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="faction-header">
+            <h1>Орки</h1>
+            <p class="faction-tagline">"WAAAGH! Больше дакки! Больше драки!"</p>
+        </section>
+
+        <div class="content-grid">
+            <div class="faction-info">
+                <h2>Об Орках</h2>
+                <p>Орки — грибоподобные гуманоиды, созданные для войны и разрушения. Они живут ради битв и считают войну высшей формой существования.</p>
+                
+                <h3>Биология орков:</h3>
+                <ul>
+                    <li>Размножаются спорами</li>
+                    <li>Технология работает по принципу "я верю что это так и должно работать"</li>
+                    <li>Чем больше орков, тем большую опасность они представляют</li>
+                </ul>
+
+                <h3>Кланы орков:</h3>
+                <div class="ork-clans">
+                    <div class="clan-card">
+                        <h4>Гофф</h4>
+                        <p>Специализируются на ближнем бою и силовых атаках</p>
+                    </div>
+                    <div class="clan-card">
+                        <h4>Плохие Луны </h4>
+                        <p>Эксперты в технологиях и стрелковом оружии</p>
+                    </div>
+                    <div class="clan-card">
+                        <h4>Змеекусы </h4>
+                        <p>Мастера скрытности и диверсий</p>
+                    </div>
+                    <div class="clan-card">
+                        <h4>Злые Солнца </h4>
+                        <p>Используют псионические способности и магию</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faction-units">
+                <h2>Военные силы</h2>
+                <ul>
+                    <li>Бойцы (Бойз)</li>
+                    <li>Нобзы (сержанты)</li>
+                    <li>Большие боссы</li>
+                    <li>Боевые касты:
+                        <ul>
+                            <li>Гретчины (рабочие)</li>
+                            <li>Стормбойз (элита)</li>
+                            <li>Коммандос (диверсанты)</li>
+                            <li>Танкбаста (истребители танков)</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>Техника орков</h3>
+                <p>Техника орков собирается из мусора, но работает благодаря коллективной вере орков. Чем больше орков верит, что что-то работает, тем лучше оно работает.</p>
+                
+                <h3>WAAAGH! энергия</h3>
+                <p>Психическая энергия, создаваемая орками во время битвы. Усиливает их лидеров и делает технологии более эффективными.</p>
+            </div>
+        </div>
+
+        <section class="gallery">
+            <h2>Галерея Орков</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('img/boyz.jpg', 'Орк бойз - основная боевая сила')">
+                    <img src="img/boyz.jpg" alt="Орк бойз">
+                    <div class="gallery-caption">Орк бойз - основная боевая сила</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/veh.jpg', 'Техника орков - смертоносная и ненадежная')">
+                    <img src="img/veh.jpg" alt="Техника орков">
+                    <div class="gallery-caption">Техника орков - смертоносная и ненадежная</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/gaz.jpg', 'Газгкулл Тракка - легендарный вождь орков')">
+                    <img src="img/gaz.jpg" alt="Газгкулл Тракка">
+                    <div class="gallery-caption">Газгкулл Тракка - легендарный вождь орков</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/storm.jpg', 'Стормбойз - элитные орки с реактивными ранцами')">
+                    <img src="img/storm.jpg" alt="Стормбойз">
+                    <div class="gallery-caption">Стормбойз - элитные орки с реактивными ранцами</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/dred.png', 'Банка-убийца - механизированный боевой костюм орков')">
+                    <img src="img/dred.png" alt="Банка-убийца">
+                    <div class="gallery-caption">Банка-убийца - механизированный боевой костюм орков</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модальное окно для увеличенного изображения -->
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage" alt="Увеличенное изображение">
+            <div id="modalCaption" class="modal-caption"></div>
+        </div>
+
+        <a href="index.html" class="btn-back">Вернуться на главную</a>
+    </main>
+
+    <!-- Кнопка возврата вверх -->
+    <button class="scroll-to-top" aria-label="Наверх">↑</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warhammer 40,000 - Энциклопедия</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="#factions">Фракции</a></li>
+				<li><a href="mag.html">Магазин</a></li>
+           		<li><a href="cart.html">Корзина</a></li>
+                <li><a href="otvet.html">Обратная связь</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Warhammer 40,000</h1>
+            <p class="tagline">"В мрачном будущем есть только война"</p>
+        </section>
+
+        <section class="intro">
+            <h2>О вселенной Warhammer 40,000</h2>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p>Warhammer 40,000 — это фантастическая вселенная, действие которой разворачивается в 41-м тысячелетии. Это время постоянной войны, где человеческая Империум борется за выживание против многочисленных врагов.</p>
+                    
+                    <h3>Ключевые аспекты вселенной:</h3>
+                    <ul>
+                        <li><strong>Империум Человечества</strong> - галактическая империя, управляемая из Terra</li>
+                        <li><strong>Силы Хаоса</strong> - демонические сущности и их приспешники</li>
+                        <li><strong>Ксеносы</strong> - инопланетные расы, угрожающие человечеству</li>
+                        <li><strong>Варп</strong> - параллельное измерение, источник псионической силы</li>
+                        <li><strong>Адептус Механикус</strong> - культ техножрецов Марса</li>
+                    </ul>
+
+                    <blockquote>
+                        "Это самое кровопролитное и жестокое из возможных будущих. 
+                        Здесь нет места миру и спокойствию, есть только бесконечные войны 
+                        и смех жаждущих богов."
+                    </blockquote>
+                </div>
+                <div class="image-content">
+                    <img src="img/logo.jpg">
+                </div>
+            </div>
+        </section>
+
+        <section id="factions" class="factions-ribbon">
+            <h2>Основные фракции</h2>
+            <div class="ribbon-container" id="ribbonContainer">
+                <div class="faction-card">
+                    <div class="faction-img" style="background-image: url('img/imp.jpg'); background-size: cover; background-position: center;"></div>
+                    <h3>Империум Человечества</h3>
+                    <p>Галактическая империя человечества, борющаяся за выживание</p>
+                    <a href="imperium.html" class="btn">Узнать больше</a>
+                </div>
+                <div class="faction-card">
+                    <div class="faction-img" style="background-image: url('img/chaos.jpg'); background-size: cover; background-position: center;"></div>
+                    <h3>Силы Хаоса</h3>
+                    <p>Демонические силы и их последователи из Ока Ужаса</p>
+                    <a href="chaos.html" class="btn">Узнать больше</a>
+                </div>
+                <div class="faction-card">
+                    <div class="faction-img" style="background-image: url('img/orks.jpg'); background-size: cover; background-position: center;"></div>
+                    <h3>Орки</h3>
+                    <p>Грибоподобные существа, живущие для войны и разрушения</p>
+                    <a href="orks.html" class="btn">Узнать больше</a>
+                </div>
+                <div class="faction-card">
+                    <div class="faction-img" style="background-image: url('img/eldar.png'); background-size: cover; background-position: center;"></div>
+                    <h3>Эльдары</h3>
+                    <p>Древняя раса с развитой технологией и псионическими способностями</p>
+                    <a href="eldar.html" class="btn">Узнать больше</a>
+                </div>
+                <div class="faction-card">
+                    <div class="faction-img" style="background-image: url('img/tau.jpg'); background-size: cover; background-position: center;"></div>
+                    <h3>Тау</h3>
+                    <p>Молодая раса, продвигающая идею "Высшего Блага"</p>
+                    <a href="tau.html" class="btn">Узнать больше</a>
+                </div>
+                <div class="faction-card">
+                    <div class="faction-img" style="background-image: url('img/necron2.png'); background-size: cover; background-position: center;"></div>
+                    <h3>Некроны</h3>
+                    <p>Древние механические существа, пробуждающиеся от долгого сна</p>
+                    <a href="necron.html" class="btn">Узнать больше</a>
+                </div>
+                <div class="faction-card">
+                    <div class="faction-img" style="background-image: url('img/tyr.png'); background-size: cover; background-position: center;"></div>
+                    <h3>Тираниды</h3>
+                    <p>Инопланетный рой, пожирающий все на своем пути</p>
+                    <a href="tyranid.html" class="btn">Узнать больше</a>
+                </div>
+            </div>
+            <div class="ribbon-nav">
+                <button class="ribbon-btn" id="prevBtn">‹</button>
+                <button class="ribbon-btn" id="nextBtn">›</button>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <div class="footer-content container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+            <p>Этот сайт создан для образовательных целей.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

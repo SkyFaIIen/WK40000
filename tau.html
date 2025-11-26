@@ -1,0 +1,134 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тау - Warhammer 40,000</title>
+    <link rel="stylesheet" href="css/page5.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">← Назад на главную</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="faction-header">
+            <h1>Империя Тау</h1>
+            <p class="faction-tagline">"За Высшее Благо!"</p>
+        </section>
+
+        <div class="content-grid">
+            <div class="faction-info">
+                <h2>Об Империи Тау</h2>
+                <p>Тау — молодая, технологически развитая раса, продвигающая философию "Высшего Блага". Они стремятся объединить все разумные расы под своим руководством для достижения общего процветания.</p>
+                
+                <h3>Касты Тау:</h3>
+                <div class="tau-castes">
+                    <div class="caste-card">
+                        <h4>Каста Огня</h4>
+                        <p>Военная каста, отвечающая за оборону и экспансию империи</p>
+                    </div>
+                    <div class="caste-card">
+                        <h4>Каста Земли</h4>
+                        <p>Производители и инженеры, создающие технологии империи</p>
+                    </div>
+                    <div class="caste-card">
+                        <h4>Каста Воды</h4>
+                        <p>Дипломаты и торговцы, обеспечивающие внешние связи</p>
+                    </div>
+                    <div class="caste-card">
+                        <h4>Каста Воздуха</h4>
+                        <p>Пилоты и разведчики, контролирующие небеса</p>
+                    </div>
+                </div>
+
+                <h3>Философия Высшего Блага:</h3>
+                <ul>
+                    <li>Коллективное благо выше индивидуального</li>
+                    <li>Прогресс через технологию</li>
+                    <li>Экспансия через дипломатию или силу</li>
+                    <li>Интеграция других рас в империю</li>
+                </ul>
+            </div>
+
+            <div class="faction-units">
+                <h2>Военная доктрина</h2>
+                <p>Тау полагаются на высокотехнологичное оружие, мобильность и координацию. Их тактика основана на комбинированных ударах с разных дистанций.</p>
+                
+                <h3>Ключевые юниты:</h3>
+                <ul>
+                    <li>Огневые воины (основная пехота)</li>
+                    <li>Крууты</li>
+                    <li>Веспиды</li>
+                    <li>Шпионы-убийцы</li>
+                    <li>Броня Тау:
+                        <ul>
+                            <li>Хаммерхед (основной танк)</li>
+                            <li>Дьявол-рыб (транспорт)</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>Союзные расы:</h3>
+                <ul>
+                    <li>Крууты (птицеподобные гуманоиды)</li>
+                    <li>Веспиды (летающие гуманоиды)</li>
+                    <li>Никассар (амфибийные существа)</li>
+                    <li>Горган (гуманоидные союзники)</li>
+                </ul>
+
+                <h3>Технологии:</h3>
+                <p>Тау обладают передовым оружием, включая плазменные ружья, ионные орудия и системы наведения. Их техника сочетает скорость и огневую мощь.</p>
+            </div>
+        </div>
+
+        <section class="gallery">
+            <h2>Галерея Тау</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('img/fire.jpg', 'Огневые воины - основная пехота касты Огня')">
+                    <img src="img/fire.jpg">
+                    <div class="gallery-caption">Войны касты огня - основная пехота </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/croot.jpg', 'Крууты - известные в Империуме как крууты-хищники или Круутис Авиана, Они встречаются по всей галактике, но большинство их представителей входит в состав Империи Тау. ')">
+                    <img src="img/croot.jpg">
+                    <div class="gallery-caption">Крууты - гуманоидная раса ксеносов. </div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/ham.jpg', 'Хаммерхед - основной танк армии Тау')">
+                    <img src="img/ham.jpg">
+                    <div class="gallery-caption">Хаммерхед - основной танк армии Тау</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/ves.jpg', 'Веспиды — раса летающих инсектоидов, примкнувших к Империи Тау; их мобильные подразделения, известные как «жалокрылы», сражаются в качестве союзных войск рядом с воинами касты Огня.')">
+                    <img src="img/ves.jpg">
+                    <div class="gallery-caption">Веспиды -  раса летающих инсектоидов, примкнувших к Империи Тау.</div>
+                </div>
+        </section>
+
+        <!-- Модальное окно для увеличенного изображения -->
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div id="modalCaption" class="modal-caption"></div>
+        </div>
+
+        <a href="index.html" class="btn-back">Вернуться на главную</a>
+    </main>
+
+    <!-- Кнопка возврата вверх -->
+    <button class="scroll-to-top" aria-label="Наверх">↑</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>

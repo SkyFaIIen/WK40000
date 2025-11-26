@@ -1,0 +1,177 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warhammer 40,000 - Мерч</title>
+    <link rel="stylesheet" href="css/mag.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Магазин</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="index.html#factions">Фракции</a></li>
+                <li><a href="mag.html" class="active">Магазин</a></li>
+           		<li><a href="cart.html">Корзина</a></li>
+                <li><a href="otvet.html">Обратная связь</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+<br>
+<br>
+        </section>
+        <section class="merch">
+            <h2>Товары Warhammer 40,000</h2>
+            
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="category">Категория:</label>
+                    <select id="category">
+                        <option value="all">Все категории</option>
+                        <option value="clothing">Одежда</option>
+                        <option value="accessories">Аксессуары</option>
+                        <option value="collectibles">Коллекционные предметы</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="faction">Фракция:</label>
+                    <select id="faction">
+                        <option value="all">Все фракции</option>
+                        <option value="imperium">Империум</option>
+                        <option value="chaos">Хаос</option>
+                        <option value="orks">Орки</option>
+                        <option value="eldar">Эльдары</option>
+                        <option value="tau">Тау</option>
+                        <option value="necrons">Некроны</option>
+                        <option value="tyranids">Тираниды</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sort">Сортировка:</label>
+                    <select id="sort">
+                        <option value="default">По умолчанию</option>
+                        <option value="price-low">Цена: по возрастанию</option>
+                        <option value="price-high">Цена: по убыванию</option>
+                        <option value="name">По названию (А-Я)</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="merch-grid">
+                <div class="merch-item" data-category="clothing" data-faction="imperium">
+                    <div class="merch-img" style="background-image: url(' img/hud.jpg  '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Футболка "Адептус Астартес"</h3>
+                        <p>Цветная футболка с  космическими десантниками</p>
+                        <div class="price">1,500 руб.</div>
+                        <button class="btn add-to-cart" data-id="1" data-name="Футболка 'Адептус Астартес'" data-price="1500" data-image="background-image: url(' img/hud.jpg '); background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+                
+                <div class="merch-item" data-category="accessories" data-faction="imperium">
+                    <div class="merch-img" style="background-image: url(' img/cup.png '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Кружка "Аквила"</h3>
+                        <p>Керамическая кружка с символом Империума</p>
+                        <div class="price">800 руб.</div>
+                        <button class="btn add-to-cart" data-id="2" data-name="Кружка 'Аквила'" data-price="800" data-image="background-image: url('  img/cup.png   '); background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+                
+                <div class="merch-item" data-category="accessories" data-faction="imperium">
+                    <div class="merch-img" style="background-image: url(' img/pe.jpg  '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Печать чистоты</h3>
+                        <p>Печать чистоты представляет собой восковую печать, которой закреплен пергамент с надписями и молитвами.</p>
+                        <div class="price">2,800 руб.</div>
+                        <button class="btn add-to-cart" data-id="3" data-name="Печать чистоты'" data-price="2800" data-image="background-image: url('img/pe.jpg'); background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+            </div>
+ <div class="merch-item" data-category="clothing" data-faction="chaos">
+                    <div class="merch-img" style="background-image: url('   '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Что-то Хаоситское"</h3>
+                        <p>КРООООВЬ!!!</p>
+                        <div class="price">2,800 руб.</div>
+                        <button class="btn add-to-cart" data-id="3" data-name="Толстовка 'Что-то Хаоситское'" data-price="2800" data-image="    background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+                
+                <div class="merch-item" data-category="collectibles" data-faction="imperium">
+                    <div class="merch-img" style="background-image: url('   '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Что-то имперское</h3>
+                        <p>Вау империя</p>
+                        <div class="price">4,500 руб.</div>
+                        <button class="btn add-to-cart" data-id="4" data-name="Что-то имперское" data-price="4500" data-image="  ;background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+                
+                <div class="merch-item" data-category="accessories" data-faction="orks">
+                    <div class="merch-img" style="background-image: url('   '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3> Что-то оркское"</h3>
+                        <p>WAAAAAAAGH!!!</p>
+                        <div class="price">600 руб.</div>
+                        <button class="btn add-to-cart" data-id="5" data-name="Что-то оркское'" data-price="600" data-image="   ;background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+                
+                <div class="merch-item" data-category="clothing" data-faction="tau">
+                    <div class="merch-img" style="background-image: url('    '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Что-то Ксеновское"</h3>
+                        <p>Вау Империя Тау</p>
+                        <div class="price">1,200 руб.</div>
+                        <button class="btn add-to-cart" data-id="6" data-name="Что-то Ксеновское"" data-price="1200" data-image="     ;background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+                
+                <div class="merch-item" data-category="collectibles" data-faction="necrons">
+                    <div class="merch-img" style="background-image: url('      '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Что-то Некронскоев</h3>
+                        <p>Стилизованный кубок с узорами Некронов</p>
+                        <div class="price">3,200 руб.</div>
+                        <button class="btn add-to-cart" data-id="7" data-name="Что-то Некронское" data-price="3200" data-image="     ;background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+                
+                <div class="merch-item" data-category="accessories" data-faction="eldar">
+                    <div class="merch-img" style="background-image: url(' img/sk.jpg  '); background-size: cover; background-position: center;"></div>
+                    <div class="merch-info">
+                        <h3>Альтушка Эльдарка</h3>
+                        <p>ЭТО ЖЕНЩИНА!!!</p>
+                        <div class="price">1,000,000 руб.</div>
+						<button class="btn add-to-cart" data-id="8" data-name="Альтушка Эльдарка'" data-price="1000000" data-image="background-image: url(' img/sk.jpg '); background-size: cover; background-position: center;">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <div class="cart-summary" id="cartSummary" style="display: none;">
+        <h3>Корзина</h3>
+        <p id="cartItems">Товаров: 0</p>
+        <p id="cartTotal">Сумма: 0 руб.</p>
+        <a href="cart.html" class="btn" id="goToCartBtn">Перейти в корзину</a>
+    </div>
+
+    <footer>
+        <div class="footer-content container">
+            <p>&copy; 2025 Warhammer 40,000 Мерч. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <script src="js/mag.js"></script>
+</body>
+</html>

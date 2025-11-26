@@ -1,0 +1,121 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Силы Хаоса - Warhammer 40,000</title>
+    <link rel="stylesheet" href="css/page2.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <div class="logo">40K</div>
+                <span>WH40K Энциклопедия</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">← Назад на главную</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="faction-header">
+            <h1>Силы Хаоса</h1>
+            <p class="faction-tagline">"Кровь для кровавого бога! Черепа для трона из черепов!"</p>
+        </section>
+
+        <div class="content-grid">
+            <div class="faction-info">
+                <h2>О Силах Хаоса</h2>
+                <p>Силы Хаоса — демонические сущности и их смертные последователи из Ока Ужаса. Они стремятся погрузить галактику в хаос и разрушение, служа четырем богам Хаоса.</p>
+                
+                <h3>Боги Хаоса:</h3>
+                <div class="chaos-gods">
+                    <div class="god-card">
+                        <h4>Кхорн</h4>
+                        <p>Бог крови, войны и убийств. Ненавидит колдовство и требует честного боя.</p>
+                    </div>
+                    <div class="god-card">
+                        <h4>Нургл</h4>
+                        <p>Бог болезней, разложения и возрождения. Дарует своим последователям "подарки".</p>
+                    </div>
+                    <div class="god-card">
+                        <h4>Тзинч</h4>
+                        <p>Бог изменений, колдовства и интриг. Мастер манипуляций и иллюзий.</p>
+                    </div>
+                    <div class="god-card">
+                        <h4>Слаанеш</h4>
+                        <p>Бог удовольствия, боли и излишеств. Ищет совершенство во всех наслаждениях.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faction-units">
+                <h2>Основные силы</h2>
+                <ul>
+                    <li>Космические Десантники Хаоса</li>
+                    <li>Легионы Предателей</li>
+                    <li>Демоны Хаоса</li>
+                    <li>Культисты Хаоса</li>
+                    <li>Повелители Бездны</li>
+                </ul>
+
+                <h3>Известные легионы</h3>
+                <ul>
+                    <li>Черный легион (Абаддон)</li>
+                    <li>Пожиратели Миров (Кхорн)</li>
+                    <li>Воины Чумы (Нургл)</li>
+                    <li>Дети Восстания (Слаанеш)</li>
+                    <li>Повелители Тысячи Сынов (Тзинч)</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="gallery">
+            <h2>Галерея Сил Хаоса</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('img/chaosspace.jpg', 'Космические Десантники Хаоса')">
+                    <img src="img/chaosspace.jpg">
+                    <div class="gallery-caption">Космические Десантники Хаоса</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/bers.jpg', 'Берсеркеры Кхорна')">
+                    <img src="img/bers.jpg">
+                    <div class="gallery-caption">Берсеркеры Кхорна</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/ded.jpg', 'Великий Нечистый - демон Нургла')">
+                    <img src="img/ded.jpg">
+                    <div class="gallery-caption">Великий Нечистый - демон Нургла</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/kold.jpg', 'Колдун Тзинча')">
+                    <img src="img/kold.jpg">
+                    <div class="gallery-caption">Колдун Тзинча</div>
+                </div>
+                <div class="gallery-item" onclick="openModal('img/slaan.jpg', 'Демонесса Слаанеш')">
+                    <img src="img/slaan.jpg">
+                    <div class="gallery-caption">Демонесса Слаанеш</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модальное окно для увеличенного изображения -->
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div id="modalCaption" class="modal-caption"></div>
+        </div>
+
+        <a href="index.html" class="btn-back">Вернуться на главную</a>
+    </main>
+
+    <!-- Кнопка возврата вверх -->
+    <button class="scroll-to-top" aria-label="Наверх">↑</button>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Warhammer 40,000 Энциклопедия. Все права принадлежат Games Workshop.</p>
+        </div>
+    </footer>
+
+    <script src="js/pages.js"></script>
+</body>
+</html>
